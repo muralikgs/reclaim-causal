@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# uv / virtualenv (uv.lock IS committed)
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML experiment outputs
+wandb/
+lightning_logs/
+*.ckpt
+*.pt
+*.pth
+
+# Generated datasets / results artifacts
+*.parquet
+*.npz
+*.npy
+
+# Secrets
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,25 @@
+[project]
+name = "causal-discovery-measurement-noise"
+version = "0.1.0"
+description = "Causal discovery under measurement noise (ECML submission)"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "networkx",
+    "torch",
+    "pytorch-lightning",
+    "causaldag",
+    "pyyaml",
+    "tqdm",
+    "seaborn",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "jupyter",
+    "wandb",
+]
+
+[tool.uv]
+# This repo is a collection of scripts, not an installable package.
+package = false
